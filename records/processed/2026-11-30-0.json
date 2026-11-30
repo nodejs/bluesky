@@ -1,0 +1,20 @@
+[
+  {
+    "action": "repost",
+    "account": "NODEJS_ORG",
+    "repostURL": "https://bsky.app/profile/aduh95.bsky.social/post/3n3kw5dpb3s2x",
+    "repostInfo": {
+      "uri": "at://did:plc:l44rpe23hr36rzm5h5m75ahq/app.bsky.feed.post/3n3kw5dpb3s2x",
+      "cid": "bafyreiemuoz6nxjvncycix6gtnmtqykcznhfey7q37adwriytpoyq7i4ly"
+    },
+    "result": {
+      "uri": "at://did:plc:abbt45q3u3bttqfs7nepehhu/app.bsky.feed.repost/3n3kwdoalyw24",
+      "cid": "bafyreidf5ssfykl227qnutf22i4g62hdx4cp2u64n2fqqs2mffdhnsxrn4",
+      "commit": {
+        "cid": "bafyreiayqvigfipeumfjrwzucl7ledh6mup5up2cclbkav5f33yftlbjsm",
+        "rev": "3n3kwdoatsw24"
+      },
+      "validationStatus": "valid"
+    }
+  }
+]
