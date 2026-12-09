@@ -1,0 +1,1 @@
+Node.js December 2026 security releases are out! Check the blog post at https://nodejs.org/en/blog/vulnerability/december-2026-security-releases
