@@ -1,0 +1,52 @@
+[
+  {
+    "action": "post",
+    "account": "NODEJS_ORG",
+    "richTextFile": "./rich.txt",
+    "richText": "December 2026 security releases are out! Make sure to update to 26.15.0, 24.24.0, or 22.24.0 today.\nFor all details, check the blog post at https://nodejs.org/en/blog/vulnerability/december-2026-security-releases\n",
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "text": "December 2026 security releases are out! Make sure to update to 26.15.0, 24.24.0, or 22.24.0 today.\nFor all details, check the blog post at https://nodejs.org/en/blog/vulnerability/december-2026-security-releases\n",
+      "facets": [
+        {
+          "index": {
+            "byteStart": 140,
+            "byteEnd": 212
+          },
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-12-09T10:17:15.721Z",
+      "embed": {
+        "$type": "app.bsky.embed.external",
+        "external": {
+          "uri": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+          "title": "Node.js — Wednesday, December 9, 2026 Security Releases",
+          "description": "Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.",
+          "thumb": {
+            "$type": "blob",
+            "ref": {
+              "$link": "bafkreidy4zsq3qoh2mwjs6udafsak2caw5wdrkhbv5xth7tibf7axpztma"
+            },
+            "mimeType": "image/png",
+            "size": 188655
+          }
+        }
+      }
+    },
+    "result": {
+      "uri": "at://did:plc:abbt45q3u3bttqfs7nepehhu/app.bsky.feed.post/3n4a53qqlnt2o",
+      "cid": "bafyreihephdv4d6fxmxworitumh6lf3rpcssyfq2fjxpbr2u46jnc3czsu",
+      "commit": {
+        "cid": "bafyreiah67zpevxhzxdc5mutgsbx6ytfmo4eh5b62ct7abh6tucyyp3gpi",
+        "rev": "3n4a53qqsil2o"
+      },
+      "validationStatus": "valid"
+    }
+  }
+]
