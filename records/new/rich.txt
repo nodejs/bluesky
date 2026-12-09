@@ -1,0 +1,2 @@
+December 2026 security releases are out! Make sure to update to 26.15.0, 24.24.0, or 22.24.0 today.
+For all details, check the blog post at https://nodejs.org/en/blog/vulnerability/december-2026-security-releases
